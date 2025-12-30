@@ -1,0 +1,11 @@
+.btn-login {
+    background-color: brown;
+    color: #FFF;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 15px;
+}
+
+.btn-login:hover {
+    opacity: 0.9;
+}
